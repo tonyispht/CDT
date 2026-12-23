@@ -1,0 +1,29 @@
+// The words that belong to this trail: accidents with wildlife, privies, cat holes, and the speed records.
+const REC_SUP = 76 + 10 / 24 + 52 / 1440, REC_UNS = REC_SUP;
+export const TX = {
+  REC_SUP, REC_UNS,
+  fkt: (d) => (d < REC_UNS ? 'That beats the fastest time on record: Brendan Hickman’s 76d 10h 52m, self-supported, from 2023.' : 'The time to beat is 76d 10h 52m, self-supported (Brendan Hickman, 2023). Before that it was Jeff Garmire’s 79d 23h 57m.'),
+  fktSetup: 'The fastest known time for the whole trail is 76 days 10 hours 52 minutes, self-supported (Brendan Hickman, 2023). You carry a small vest pack, meet your crew at road crossings, and sleep in short naps. The clock runs on your moving time plus every stop.',
+  wild: {
+    bear: { head: '🐻 Swatted by a bear', days: [4, 7], bill: 640, log: 'Clawed by a black bear', intro: 'One paw, one second. The bear is gone before you hit the ground, and your arm and shoulder are open. Two hikers tie it up with a bandana, push the SOS button and wait with you for the helicopter.', why: 'Forty-one stitches, antibiotics, and the first of several rabies shots. The ranger who takes the report asks you to say the part about the petting again, slowly.' },
+    griz: { head: '🐻 Mauled by a grizzly', days: [9, 14], bill: 1500, log: 'Mauled by a grizzly bear', intro: 'You never see it start. Then you are face down with your hands locked behind your neck and your pack is the only thing between you and it. It stops when you stop moving. You push SOS with a hand that shakes too much to feel the button.', why: 'Ninety stitches, two operations and a wildlife officer with a notebook. She says playing dead was the one thing you did right. She has a list of the others.' },
+    snake: { head: '🐍 Bitten by a rattlesnake', days: [3, 6], bill: 900, log: 'Bitten by a rattlesnake', intro: 'It burns, then it swells, then your fingers will not close. You sit still, keep the bite low and push SOS. A search and rescue team flies you out.', why: 'Antivenom, a drip, and a night of nurses drawing pen lines round the swelling. The doctor says almost everyone who is bitten on the hand was trying to pick it up.' },
+    goat: { head: '🐐 Butted by a mountain goat', days: [5, 8], bill: 760, log: 'Gored by a mountain goat', intro: 'It lowers its head and walks into you like a door closing. You go backwards over a rock. When you can breathe again it is licking the place where you were standing.', why: 'Three cracked ribs and a puncture in your thigh. Mountain goats want the salt in your sweat, says the nurse, and they do not ask nicely.' },
+    elk: { head: '🦌 Hit by a bull elk', days: [5, 8], bill: 760, log: 'Run over by a bull elk', intro: 'Seven hundred pounds of elk comes at you sideways, antlers first. Then the sky, then the ground. Two bow hunters find you and carry you out.', why: 'Cracked ribs, a concussion and an antler-shaped bruise. It is the rut, the doctor says. He thought you were another elk.' },
+    moose: { head: '🫎 Stomped by a moose', days: [6, 10], bill: 880, log: 'Trampled by a moose', intro: 'Its ears go flat, and then it is on top of you, all knees and hooves. It is over in five seconds. You lie in the willows and count your arms and legs.', why: 'Four broken ribs and a hoof print you will show people for years. Moose hurt more hikers out here than bears do, says the doctor.' },
+    bison: { head: '🦬 Tossed by a bison', days: [6, 10], bill: 980, log: 'Tossed by a bison in Yellowstone', intro: 'The tail goes up. You have time to think “oh, the tail”. Then you are in the air, quite high, and then you are not.', why: 'A broken collarbone, a hole in your thigh, and nine tourists who filmed it. The ranger says it happens every summer: a hundred yards, he says. That is what the signs are for.' }
+  },
+  privy: [
+    'A spider the size of a quarter watches you from the corner. You watch it back.', 'Someone has written “BRING TP. TRUST ME.” on the wall. You trust them.',
+    'It is a throne: a box with a seat, no walls, and a view of two oceans’ worth of mountains. Best seat on the trail.', 'A sign says “Keep the door shut. Porcupines.” The seat has tooth marks in it.',
+    'A vault toilet. It has a door, a lock and actual paper. You consider staying.', 'A chipmunk runs out as you go in. Fair enough, it was here first.',
+    'Graffiti on the wall: “Hike your own hike. Poop your own poop.” Wise words.', 'It smells exactly as bad as you feared, and the light through the vent is lovely.'
+  ],
+  tree: ['You find a nice wide spruce. It does not judge.', 'Behind a boulder, well off the trail. Ahh.', 'A juniper gives you some privacy. Some.', 'A cow watches, chewing.', 'There is not one tree for forty miles. You choose a direction and hope.', 'You stand right on the Divide. Half for each ocean.'],
+  finale: {
+    north: 'The trees open on a line cut straight through the forest, up one side of the lake and down the other. A small stone obelisk stands in the middle of it. You put one foot in Canada and leave the other in Montana, and nobody says anything. There is only the water. Three thousand miles of it started as snow on your left or your right.',
+    south: 'The road gets fainter, and the hills get browner, and then there is a stone monument with a fence behind it and nothing else at all. You put your hand on it. It is hot from the sun. Your shuttle is a dot of dust on the horizon, and for once you are in no hurry.'
+  },
+  // what the last page says about things you did on the way
+  badges: { waters: 'You poured one bottle into two oceans.', cliff: 'You walked up through the old cliff houses above the Gila.', elbert: 'You climbed Mount Elbert, the top of Colorado.', triple: 'You stood on Triple Divide Peak, where three oceans begin.', geyser: 'You saw Old Faithful go off.', pie: 'You ate pie in Pie Town.', squaretop: 'You swam under Squaretop Mountain.', fest: 'You danced at Trail Days in Silver City.' }
+};
