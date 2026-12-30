@@ -1,8 +1,8 @@
 {
  "id": "./",
- "name": "Continental Divide Trail: A Thru-Hike",
- "short_name": "CDT Hike",
- "description": "Walk all 3,040.4 miles of the Continental Divide Trail, Mexico to Canada.",
+ "name": "Miles From Home: Continental Divide Trail",
+ "short_name": "Miles From Home",
+ "description": "Walk the Continental Divide Trail and America’s other great long trails as a character you made yourself. Free, in your browser.",
  "start_url": "./",
  "scope": "./",
  "display": "fullscreen",
